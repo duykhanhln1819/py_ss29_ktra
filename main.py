@@ -89,7 +89,7 @@ while True:
 
                 current_vehicle.drive(distance)
 
-                print("\n[Thành công]: Cập nhật lộ trình xe chạy thành công.")
+                print("[Thành công]: Cập nhật lộ trình xe chạy thành công.")
                 print(
                     f"Tổng quãng đường tích lũy (Odometer): {current_vehicle.odometer:.1f} km")
                 print(
